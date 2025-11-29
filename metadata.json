@@ -1,0 +1,5 @@
+{
+  "name": "Homework Handwriter",
+  "description": "Upload a question PDF and a handwriting sample. The app solves the questions and generates a PDF with solutions in your handwriting style using Gemini AI.",
+  "requestFramePermissions": []
+}
